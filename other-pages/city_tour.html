@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Tour - Vintage Double Decker Bus Tour & Thames River Cruise</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="city-tour-page">
+    <!-- Header -->
+    <header class="header header--city-tour">
+        <div class="header__container">
+            <div class="header__logo">
+                <img src="../images/logo.png" alt="logo" class="header__logo-img">
+            </div>
+            <nav class="header__nav">
+                <button class="header__nav-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="header__nav-list" id="mobileMenu">
+                    <li class="header__nav-item">
+                        <a href="../index.html" class="header__nav-link">Home</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#" class="header__nav-link">About Us</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#" class="header__nav-link">Popular Destinations</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#" class="header__nav-link">Our Packages</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#" class="header__nav-link">Help</a>
+                    </li>
+                </ul>
+                <div class="header__auth">
+                    <button class="header__signin-btn">Sign In</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main main--city-tour">
+        <div class="main__container">
+            <!-- Page Header -->
+            <section class="city-tour__header">
+                <h1 class="city-tour__title">
+                    Vintage Double Decker Bus Tour & Thames River Cruise
+                </h1>
+                
+                <!-- Location and Rating -->
+                <div class="city-tour__meta">
+                    <div class="city-tour__location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Gothenburg</span>
+                    </div>
+                    <div class="city-tour__separator"></div>
+                    <div class="city-tour__rating">
+                        <div class="city-tour__stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="city-tour__reviews">(348 reviews)</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Main Gallery Section -->
+            <section class="city-tour__gallery">
+                <div class="city-tour__gallery-content">
+                    <div class="city-tour__gallery-left">
+                        <div class="city-tour__main-image">
+                            <img src="../images/city-tour-main.png" alt="City Tour Main" class="city-tour__main-img">
+                        </div>
+                        
+                        <div class="city-tour__thumbnail-grid">
+                            <div class="city-tour__thumbnail">
+                                <img src="../images/city-tour-thumb-1.png" alt="City Tour Thumbnail 1" class="city-tour__thumb-img">
+                            </div>
+                            <div class="city-tour__thumbnail">
+                                <img src="../images/city-tour-thumb-1.png" alt="City Tour Thumbnail 2" class="city-tour__thumb-img">
+                            </div>
+                            <div class="city-tour__thumbnail">
+                                <img src="../images/city-tour-thumb-1.png" alt="City Tour Thumbnail 3" class="city-tour__thumb-img">
+                            </div>
+                            <div class="city-tour__thumbnail">
+                                <img src="../images/city-tour-thumb-1.png" alt="City Tour Thumbnail 4" class="city-tour__thumb-img">
+                            </div>
+                            <div class="city-tour__thumbnail">
+                                <img src="../images/city-tour-thumb-1.png" alt="City Tour Thumbnail 5" class="city-tour__thumb-img">
+                            </div>
+                        </div>
+
+                        
+
+                        <!-- Tour Information Cards -->
+                        <div class="city-tour__info-cards">
+                            <div class="city-tour__info-card">
+                                <div class="city-tour__info-header">
+                                    <div class="city-tour__info-icon">
+                                        <i class="fas fa-times"></i>
+                                    </div>
+                                    <span class="city-tour__info-title">Free cancellation</span>
+                                </div>
+                                <p class="city-tour__info-description">Cancel up to 24 hours in advance to receive a full refund</p>
+                            </div>
+                            
+                            <div class="city-tour__info-card">
+                                <div class="city-tour__info-header">
+                                    <div class="city-tour__info-icon">
+                                        <i class="fas fa-spray-can"></i>
+                                    </div>
+                                    <span class="city-tour__info-title">Health precautions</span>
+                                </div>
+                                <p class="city-tour__info-description">Special health and safety measures apply. Learn more</p>
+                            </div>
+                            
+                            <div class="city-tour__info-card">
+                                <div class="city-tour__info-header">
+                                    <div class="city-tour__info-icon">
+                                        <i class="fas fa-mobile-alt"></i>
+                                    </div>
+                                    <span class="city-tour__info-title">Mobile ticketing</span>
+                                </div>
+                                <p class="city-tour__info-description">Use your phone or print your voucher</p>
+                            </div>
+                            
+                            <div class="city-tour__info-card">
+                                <div class="city-tour__info-header">
+                                    <div class="city-tour__info-icon">
+                                        <i class="fas fa-clock"></i>
+                                    </div>
+                                    <span class="city-tour__info-title">Duration 3.5 hours</span>
+                                </div>
+                                <p class="city-tour__info-description">Check availability to see starting times.</p>
+                            </div>
+                            
+                            <div class="city-tour__info-card">
+                                <div class="city-tour__info-header">
+                                    <div class="city-tour__info-icon">
+                                        <i class="fas fa-bolt"></i>
+                                    </div>
+                                    <span class="city-tour__info-title">Instant confirmation</span>
+                                </div>
+                                <p class="city-tour__info-description">Don't wait for the confirmation!</p>
+                            </div>
+                            
+                            <div class="city-tour__info-card">
+                                <div class="city-tour__info-header">
+                                    <div class="city-tour__info-icon">
+                                        <i class="fas fa-headset"></i>
+                                    </div>
+                                    <span class="city-tour__info-title">Live tour guide in English</span>
+                                </div>
+                                <p class="city-tour__info-description">English</p>
+                            </div>
+                        </div>
+                    </div>
+
+                  
+
+                    <!-- Booking Card -->
+                    <div class="city-tour__booking-card">
+                        <h3 class="city-tour__booking-title">Booking</h3>
+                        
+                        <div class="city-tour__booking-form">
+                            <div class="city-tour__form-group">
+                                <label class="city-tour__form-label">From</label>
+                                <div class="city-tour__form-input">
+                                    <span class="city-tour__form-text">10/12/2021</span>
+                                    <i class="fas fa-calendar"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="city-tour__form-group">
+                                <label class="city-tour__form-label">To</label>
+                                <div class="city-tour__form-input">
+                                    <span class="city-tour__form-text">10/12/2021</span>
+                                    <i class="fas fa-calendar"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="city-tour__form-group">
+                                <label class="city-tour__form-label">No. of guest</label>
+                                <div class="city-tour__form-input">
+                                    <span class="city-tour__form-text">2 adults</span>
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="city-tour__price-section">
+                            <span class="city-tour__subtotal">subtotal</span>
+                            <div class="city-tour__price">$78.90</div>
+                        </div>
+                        
+                        <div class="city-tour__booking-actions">
+                            <button class="city-tour__confirm-btn">
+                                <span>confirm booking</span>
+                            </button>
+                            
+                            <button class="city-tour__wishlist-btn">
+                                <i class="fas fa-heart"></i>
+                                <span>Save to wishlist</span>
+                            </button>
+                            
+                            <button class="city-tour__share-btn">
+                                <i class="fas fa-share-alt"></i>
+                                <span>Share the activity</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tour Description Section -->
+                        <div class="city-tour__description-section">
+                            <h3 class="city-tour__description-title">Description</h3>
+                            <p class="city-tour__description-text">
+                                See the highlights of London via 2 classic modes of transport on this half-day adventure. First, you will enjoy great views of Westminster Abbey, the Houses of Parliament, and the London Eye, as you meander through the historic streets on board a vintage double decker bus. Continue to see St. Paul's Cathedral, Sir Christopher Wren's architectural masterpiece, where Admirals Nelson and Wellington are buried, and Princess Diana and Prince Charles got married. Continue to the Tower of London, built nearly 1,000 years ago during the reign of William the Conqueror. Home to the Crown Jewels, the Tower is protected by the famous Beefeaters, and the imposing palace has been used as a fortress and a prison throughout its history. Your guide will take you to Traitors Gate, where prisoners entered the Tower for the last time. Next, take a short trip along the River Thames, passing Shakespeare's Globe, Cleopatra's Needle, and London Bridge, before arriving at Westminster Pier. Rejoin the bus and head for Buckingham Palace. Make your way to the perfect spot to watch the world famous Changing of the Guard ceremony as the soldiers, dressed in their fabulous tunics and busbies, march to military music.
+                            </p>
+                            <div class="city-tour__description-divider"></div>
+                        </div>
+                          <!-- Activity Section -->
+                    <div class="city-tour__activity-section">
+                        <h3 class="city-tour__section-title">Activity</h3>
+                        
+                        <!-- What you will do -->
+                        <div class="city-tour__activity-content">
+                            <h4 class="city-tour__activity-subtitle">What you will do</h4>
+                            <ul class="city-tour__activity-list">
+                                <li>Discover London on board a classic Routemaster vintage double decker bus</li>
+                                <li>Cruise down the River Thames</li>
+                                <li>See the Changing of the Guard</li>
+                                <li>Go to Westminster Abbey</li>
+                                <li>Listen to the chimes of Big Ben and see the Houses of Parliament</li>
+                            </ul>
+                        </div>
+
+                        <div class="city-tour__section-divider"></div>
+
+                        <!-- What is included / not included -->
+                        <div class="city-tour__inclusions-section">
+                            <h4 class="city-tour__section-subtitle">What is included / not included</h4>
+                            
+                            <div class="city-tour__inclusions-grid">
+                                <div class="city-tour__inclusions-column">
+                                    <h5 class="city-tour__inclusions-title">Includes</h5>
+                                    <ul class="city-tour__inclusions-list">
+                                        <li>Double-decker Routemaster tour</li>
+                                        <li>Short trip along the River Thames</li>
+                                        <li>Changing of the Guard</li>
+                                        <li>Gratuities</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="city-tour__inclusions-column">
+                                    <h5 class="city-tour__inclusions-title">Not Includes</h5>
+                                    <ul class="city-tour__inclusions-list">
+                                        <li>Food and drinks</li>
+                                        <li>Hotel pickup and drop-off</li>
+                                        <li>Personal expenses</li>
+                                        <li>Optional activities</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="city-tour__section-divider"></div>
+
+                        <!-- Safety Section -->
+                        <div class="city-tour__safety-section">
+                            <h4 class="city-tour__section-subtitle">Safety</h4>
+                            <ul class="city-tour__safety-list">
+                                <li>All required protective equipment is provided</li>
+                                <li>All areas that customers touch are frequently cleaned</li>
+                                <li>You must keep social distance while in vehicles</li>
+                                <li>The number of visitors is limited to reduce crowds</li>
+                            </ul>
+                        </div>
+
+                        <div class="city-tour__section-divider"></div>
+
+                        <!-- Details Section -->
+                        <div class="city-tour__details-info">
+                            <h4 class="city-tour__section-subtitle">Details</h4>
+                            
+                            <div class="city-tour__details-grid">
+                                <div class="city-tour__detail-info">
+                                    <h5 class="city-tour__detail-label">Language</h5>
+                                    <p class="city-tour__detail-value">English, French</p>
+                                </div>
+                                
+                                <div class="city-tour__detail-info">
+                                    <h5 class="city-tour__detail-label">Duration</h5>
+                                    <p class="city-tour__detail-value">2 hours</p>
+                                </div>
+                                
+                                <div class="city-tour__detail-info">
+                                    <h5 class="city-tour__detail-label">Number of people</h5>
+                                    <p class="city-tour__detail-value">5 People</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="city-tour__section-divider"></div>
+
+                        <!-- Meeting Point Section -->
+                        <div class="city-tour__meeting-section">
+                            <h4 class="city-tour__section-subtitle">Meeting point address</h4>
+                            <p class="city-tour__meeting-description">
+                                Meet your guide inside the west entrance of Altab Ali Park (Whitechapel Road). It's opposite the entrance to Aldgate East Tube Station and the Whitechapel Gallery. Look for a guide wearing SMT attire and holding a red SMT flag
+                            </p>
+                            
+                            <div class="city-tour__map-section">
+                                <h5 class="city-tour__map-title">Open in Google Maps</h5>
+                                <div class="city-tour__map-placeholder">
+                                    <!-- Map placeholder - sẽ được thay thế bằng Google Maps embed -->
+                                    <div class="city-tour__map-image">
+                                        <img src="../images/map-placeholder.png" alt="Map Location" class="city-tour__map-img">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+            <!-- Reviews Section -->
+            <section class="city-tour__reviews">
+                <h2 class="city-tour__section-title">Customer Reviews</h2>
+                <div class="city-tour__reviews-grid">
+                    <div class="city-tour__review-card">
+                        <div class="city-tour__review-header">
+                            <img src="../images/reviewer-1.png" alt="Reviewer 1" class="city-tour__reviewer-avatar">
+                            <div class="city-tour__reviewer-info">
+                                <h4>Sarah Johnson</h4>
+                                <div class="city-tour__review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="city-tour__review-text">
+                            "Absolutely fantastic tour! The vintage bus was charming and the river cruise was breathtaking. 
+                            Our guide was knowledgeable and friendly. Highly recommend!"
+                        </p>
+                    </div>
+                    
+                    <div class="city-tour__review-card">
+                        <div class="city-tour__review-header">
+                            <img src="../images/reviewer-2.png" alt="Reviewer 2" class="city-tour__reviewer-avatar">
+                            <div class="city-tour__reviewer-info">
+                                <h4>Michael Chen</h4>
+                                <div class="city-tour__review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="city-tour__review-text">
+                            "Great way to see Gothenburg! The combination of bus and boat tour gives you the best of both worlds. 
+                            Perfect for photography enthusiasts."
+                        </p>
+                    </div>
+                    
+                    <div class="city-tour__review-card">
+                        <div class="city-tour__review-header">
+                            <img src="../images/reviewer-3.png" alt="Reviewer 3" class="city-tour__reviewer-avatar">
+                            <div class="city-tour__reviewer-info">
+                                <h4>Emma Rodriguez</h4>
+                                <div class="city-tour__review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="city-tour__review-text">
+                            "Very enjoyable experience. The vintage bus was comfortable and the river views were spectacular. 
+                            Would definitely do this again!"
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ Section -->
+            <section class="city-tour__faq">
+                <h2 class="city-tour__section-title">Frequently Asked Questions</h2>
+                <div class="city-tour__faq-list">
+                    <div class="city-tour__faq-item">
+                        <div class="city-tour__faq-question">
+                            <h4>What should I bring with me?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="city-tour__faq-answer">
+                            <p>We recommend bringing comfortable walking shoes, a camera, and weather-appropriate clothing. 
+                            Refreshments are provided, but you may want to bring additional water.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="city-tour__faq-item">
+                        <div class="city-tour__faq-question">
+                            <h4>Is the tour suitable for children?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="city-tour__faq-answer">
+                            <p>Yes! Children of all ages are welcome. Children under 5 travel free, and we offer special 
+                            family rates for groups with children.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="city-tour__faq-item">
+                        <div class="city-tour__faq-question">
+                            <h4>What happens if it rains?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="city-tour__faq-answer">
+                            <p>The tour operates in all weather conditions. The bus is fully enclosed and heated, and the 
+                            river cruise vessel has indoor and outdoor viewing areas.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="city-tour__faq-item">
+                        <div class="city-tour__faq-question">
+                            <h4>Can I cancel or modify my booking?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="city-tour__faq-answer">
+                            <p>Free cancellation up to 24 hours before the tour. Modifications can be made up to 48 hours 
+                            in advance, subject to availability.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <!-- Featured Destinations Section -->
+        <section class="featured-destinations">
+            <div class="featured-destinations__container">
+                <div class="featured-destinations__header">
+                    <div class="featured-destinations__text">
+                        <h3 class="featured-destinations__title">Featured Destinations</h3>
+                        <p class="featured-destinations__description">
+                            Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. 
+                            Velit officia consequat duis enim velit mollit
+                        </p>
+                    </div>
+                    <div class="featured-destinations__navigation">
+                        <button class="featured-destinations__nav-btn">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="featured-destinations__nav-btn">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="featured-destinations__carousel">
+                    <div class="featured-destinations__card">
+                        <div class="featured-destinations__card-image">
+                            <img src="../images/tour-1.png" alt="Tour 1" class="featured-destinations__img">
+                        </div>
+                        <div class="featured-destinations__card-content">
+                            <h4 class="featured-destinations__card-title">Alaska: Westminster to Greenwich River Thames</h4>
+                            <div class="featured-destinations__card-details">
+                                <span class="featured-destinations__detail">Duration 2 hours</span>
+                                <span class="featured-destinations__detail">Transport Facility</span>
+                                <span class="featured-destinations__detail">Family Plan</span>
+                            </div>
+                            <div class="featured-destinations__card-rating">
+                                <div class="featured-destinations__stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="featured-destinations__reviews">204 reviews</span>
+                            </div>
+                            <div class="featured-destinations__card-price">
+                                <span class="featured-destinations__price">$35.00</span>
+                                <span class="featured-destinations__per-person">per person</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="featured-destinations__card">
+                        <div class="featured-destinations__card-image">
+                            <img src="../images/tour-1.png" alt="Tour 2" class="featured-destinations__img">
+                        </div>
+                        <div class="featured-destinations__card-content">
+                            <h4 class="featured-destinations__card-title">Alaska: Vintage Double Decker Bus Tour & Thames</h4>
+                            <div class="featured-destinations__card-details">
+                                <span class="featured-destinations__detail">Duration 3 hours</span>
+                                <span class="featured-destinations__detail">Transport Facility</span>
+                                <span class="featured-destinations__detail">Family Plan</span>
+                            </div>
+                            <div class="featured-destinations__card-rating">
+                                <div class="featured-destinations__stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="featured-destinations__reviews">156 reviews</span>
+                            </div>
+                            <div class="featured-destinations__card-price">
+                                <span class="featured-destinations__price">$45.00</span>
+                                <span class="featured-destinations__per-person">per person</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="featured-destinations__card">
+                        <div class="featured-destinations__card-image">
+                            <img src="../images/tour-1.png" alt="Tour 3" class="featured-destinations__img">
+                        </div>
+                        <div class="featured-destinations__card-content">
+                            <h4 class="featured-destinations__card-title">Alaska: Magic of London Tour with Afternoon Tea</h4>
+                            <div class="featured-destinations__card-details">
+                                <span class="featured-destinations__detail">Duration 4 hours</span>
+                                <span class="featured-destinations__detail">Transport Facility</span>
+                                <span class="featured-destinations__detail">Family Plan</span>
+                            </div>
+                            <div class="featured-destinations__card-rating">
+                                <div class="featured-destinations__stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="featured-destinations__reviews">189 reviews</span>
+                            </div>
+                            <div class="featured-destinations__card-price">
+                                <span class="featured-destinations__price">$55.00</span>
+                                <span class="featured-destinations__per-person">per person</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h3 class="footer__title">Language & Currency</h3>
+                    <div class="footer__dropdown">
+                        <select class="footer__select">
+                            <option value="en">🇺🇸 English</option>
+                            <option value="sv">🇸🇪 Svenska</option>
+                            <option value="de">🇩🇪 Deutsch</option>
+                        </select>
+                    </div>
+                    <div class="footer__dropdown">
+                        <select class="footer__select">
+                            <option value="sek">SEK - Swedish Krona</option>
+                            <option value="eur">EUR - Euro</option>
+                            <option value="usd">USD - US Dollar</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="footer__section">
+                    <h3 class="footer__title">Company</h3>
+                    <ul class="footer__links">
+                        <li><a href="#" class="footer__link">About Us</a></li>
+                        <li><a href="#" class="footer__link">Careers</a></li>
+                        <li><a href="#" class="footer__link">Press</a></li>
+                        <li><a href="#" class="footer__link">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h3 class="footer__title">Support</h3>
+                    <ul class="footer__links">
+                        <li><a href="#" class="footer__link">Help Center</a></li>
+                        <li><a href="#" class="footer__link">Safety Information</a></li>
+                        <li><a href="#" class="footer__link">Travel Guidelines</a></li>
+                        <li><a href="#" class="footer__link">Accessibility</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h3 class="footer__title">Legal</h3>
+                    <ul class="footer__links">
+                        <li><a href="#" class="footer__link">Terms of Service</a></li>
+                        <li><a href="#" class="footer__link">Privacy Policy</a></li>
+                        <li><a href="#" class="footer__link">Cookie Policy</a></li>
+                        <li><a href="#" class="footer__link">GDPR</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h3 class="footer__title">Payment Methods</h3>
+                    <div class="footer__payment">
+                        <img src="../images/payment-visa.png" alt="Visa" class="footer__payment-icon">
+                        <img src="../images/payment-mastercard.png" alt="Mastercard" class="footer__payment-icon">
+                        <img src="../images/payment-paypal.png" alt="PayPal" class="footer__payment-icon">
+                        <img src="../images/payment-klarna.png" alt="Klarna" class="footer__payment-icon">
+                    </div>
+                </div>
+                
+                <div class="footer__section">
+                    <h3 class="footer__title">Follow Us</h3>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link footer__social-link--facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="footer__social-link footer__social-link--twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="footer__social-link footer__social-link--instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="footer__social-link footer__social-link--youtube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">
+                    © 2024 City Tour Company. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Listing - Travel Website</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header header--profile">
+        <div class="header__container">
+            <div class="header__logo">
+                <!-- <h1 class="header__title">tour guide</h1> -->
+                <img src="../../images/logo.png" alt="logo" class="header__logo-img">
+            </div>
+            <nav class="header__nav">
+                <button class="header__nav-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="header__nav-list" id="mobileMenu">
+                    <li class="header__nav-item">
+                        <a href="../index.html" class="header__nav-link">Home</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#" class="header__nav-link">About Us</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#" class="header__nav-link">Popular Destinations</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#" class="header__nav-link">Our Packages</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#" class="header__nav-link">Help</a>
+                    </li>
+                </ul>
+                <div class="header__auth">
+                    <button class="header__signin-btn">Sign In</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main--city-listing">
+        <div class="city-listing__container">
+            <!-- Filters Sidebar -->
+            <aside class="city-listing__filters">
+                <!-- Availability Filter -->
+                <div class="city-listing__filter-card">
+                    <h3 class="city-listing__filter-title">Availability</h3>
+                    <div class="city-listing__filter-divider"></div>
+                    
+                    <div class="city-listing__filter-group">
+                        <label class="city-listing__filter-label">From</label>
+                        <div class="city-listing__date-input">
+                            <span class="city-listing__date-text">10/12/2021</span>
+                            <i class="bx bx-calendar"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="city-listing__filter-group">
+                        <label class="city-listing__filter-label">To</label>
+                        <div class="city-listing__date-input">
+                            <span class="city-listing__date-text">10/12/2021</span>
+                            <i class="bx bx-calendar"></i>
+                        </div>
+                    </div>
+                    
+                    <button class="city-listing__check-btn">check availability</button>
+                </div>
+
+                <!-- Theme Filter -->
+                <div class="city-listing__filter-card">
+                    <h3 class="city-listing__filter-title">Theme</h3>
+                    <div class="city-listing__filter-divider"></div>
+                    
+                    <div class="city-listing__filter-options">
+                        <label class="city-listing__checkbox-item">
+                            <input type="checkbox" class="city-listing__checkbox">
+                            <span class="city-listing__checkbox-custom"></span>
+                            <span class="city-listing__checkbox-text">Water activities</span>
+                        </label>
+                        
+                        <label class="city-listing__checkbox-item">
+                            <input type="checkbox" class="city-listing__checkbox">
+                            <span class="city-listing__checkbox-custom"></span>
+                            <span class="city-listing__checkbox-text">Good for social distancing</span>
+                        </label>
+                        
+                        <label class="city-listing__checkbox-item">
+                            <input type="checkbox" class="city-listing__checkbox">
+                            <span class="city-listing__checkbox-custom"></span>
+                            <span class="city-listing__checkbox-text">Adrenaline</span>
+                        </label>
+                        
+                        <label class="city-listing__checkbox-item">
+                            <input type="checkbox" class="city-listing__checkbox">
+                            <span class="city-listing__checkbox-custom"></span>
+                            <span class="city-listing__checkbox-text">Nature</span>
+                        </label>
+                        
+                        <label class="city-listing__checkbox-item">
+                            <input type="checkbox" class="city-listing__checkbox">
+                            <span class="city-listing__checkbox-custom"></span>
+                            <span class="city-listing__checkbox-text">Hidden gems</span>
+                        </label>
+                        
+                        <label class="city-listing__checkbox-item">
+                            <input type="checkbox" class="city-listing__checkbox">
+                            <span class="city-listing__checkbox-custom"></span>
+                            <span class="city-listing__checkbox-text">Street art & grafitti</span>
+                        </label>
+                        
+                        <label class="city-listing__checkbox-item">
+                            <input type="checkbox" class="city-listing__checkbox">
+                            <span class="city-listing__checkbox-custom"></span>
+                            <span class="city-listing__checkbox-text">Food</span>
+                        </label>
+                    </div>
+                    
+                    <button class="city-listing__show-more-btn">Show More Destinations</button>
+                </div>
+
+                <!-- Duration Filter -->
+                <div class="city-listing__filter-card">
+                    <h3 class="city-listing__filter-title">Duration</h3>
+                    <div class="city-listing__filter-divider"></div>
+                    
+                    <div class="city-listing__filter-options">
+                        <label class="city-listing__checkbox-item">
+                            <input type="checkbox" class="city-listing__checkbox">
+                            <span class="city-listing__checkbox-custom"></span>
+                            <span class="city-listing__checkbox-text">0-3 hours</span>
+                        </label>
+                        
+                        <label class="city-listing__checkbox-item">
+                            <input type="checkbox" class="city-listing__checkbox">
+                            <span class="city-listing__checkbox-custom"></span>
+                            <span class="city-listing__checkbox-text">3-5 hours</span>
+                        </label>
+                        
+                        <label class="city-listing__checkbox-item">
+                            <input type="checkbox" class="city-listing__checkbox">
+                            <span class="city-listing__checkbox-custom"></span>
+                            <span class="city-listing__checkbox-text">5-7 hours</span>
+                        </label>
+                        
+                        <label class="city-listing__checkbox-item">
+                            <input type="checkbox" class="city-listing__checkbox">
+                            <span class="city-listing__checkbox-custom"></span>
+                            <span class="city-listing__checkbox-text">Full day (7+ hours)</span>
+                        </label>
+                        
+                        <label class="city-listing__checkbox-item">
+                            <input type="checkbox" class="city-listing__checkbox">
+                            <span class="city-listing__checkbox-custom"></span>
+                            <span class="city-listing__checkbox-text">Multi-day</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Destination Filter -->
+                <div class="city-listing__filter-card">
+                    <h3 class="city-listing__filter-title">Destination</h3>
+                    <div class="city-listing__filter-divider"></div>
+                    
+                    <div class="city-listing__filter-options">
+                        <label class="city-listing__checkbox-item">
+                            <input type="checkbox" class="city-listing__checkbox">
+                            <span class="city-listing__checkbox-custom"></span>
+                            <span class="city-listing__checkbox-text">Biscayne Bay</span>
+                        </label>
+                        
+                        <label class="city-listing__checkbox-item">
+                            <input type="checkbox" class="city-listing__checkbox">
+                            <span class="city-listing__checkbox-custom"></span>
+                            <span class="city-listing__checkbox-text">Downtown Miami</span>
+                        </label>
+                        
+                        <label class="city-listing__checkbox-item">
+                            <input type="checkbox" class="city-listing__checkbox">
+                            <span class="city-listing__checkbox-custom"></span>
+                            <span class="city-listing__checkbox-text">Wynwood Arts District</span>
+                        </label>
+                        
+                        <label class="city-listing__checkbox-item">
+                            <input type="checkbox" class="city-listing__checkbox">
+                            <span class="city-listing__checkbox-custom"></span>
+                            <span class="city-listing__checkbox-text">Port of Miami</span>
+                        </label>
+                        
+                        <label class="city-listing__checkbox-item">
+                            <input type="checkbox" class="city-listing__checkbox">
+                            <span class="city-listing__checkbox-custom"></span>
+                            <span class="city-listing__checkbox-text">Everglades National Park</span>
+                        </label>
+                        
+                        <label class="city-listing__checkbox-item">
+                            <input type="checkbox" class="city-listing__checkbox">
+                            <span class="city-listing__checkbox-custom"></span>
+                            <span class="city-listing__checkbox-text">Fisher Island</span>
+                        </label>
+                        
+                        <label class="city-listing__checkbox-item">
+                            <input type="checkbox" class="city-listing__checkbox">
+                            <span class="city-listing__checkbox-custom"></span>
+                            <span class="city-listing__checkbox-text">Coconut Grove</span>
+                        </label>
+                    </div>
+                    
+                    <button class="city-listing__show-more-btn">Show More Destinations</button>
+                </div>
+            </aside>
+
+            <!-- City Listing Content -->
+            <section class="city-listing__content">
+                <!-- Tour Card 1 -->
+                <div class="tour-card">
+                    <div class="tour-card__image">
+                        <img src="../../images/city-tour-main.png" alt="Westminster to Greenwich River Thames">
+                    </div>
+                    <div class="tour-card__content">
+                        <div>
+                            <div><div class="tour-card__tags">
+                            <span class="tour-card__tag">Water Activities</span>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__rating">
+                                <div class="tour-card__stars">
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--empty">★</span>
+                                </div>
+                                <span class="tour-card__reviews">(584 reviews)</span>
+                            </div>
+                        </div>
+                        <h3 class="tour-card__title">Westminster to Greenwich River Thames</h3>
+                        <div class="tour-card__features">
+                            <div class="tour-card__feature">
+                                <i class="fas fa-clock"></i>
+                                <span>2 hours</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-bus"></i>
+                                <span>Transport</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-users"></i>
+                                <span>Family Plan</span>
+                            </div>
+                        </div></div>
+                        </div>
+                        <div class="tour-card__price">
+                            <span class="tour-card__price-amount">$35.00</span>
+                            <span class="tour-card__price-text">per person</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tour Card 2 -->
+                <div class="tour-card">
+                    <div class="tour-card__image">
+                        <img src="../../images/city-tour-main.png" alt="Westminster to Greenwich River Thames">
+                    </div>
+                    <div class="tour-card__content">
+                        <div>
+                            <div><div class="tour-card__tags">
+                            <span class="tour-card__tag">Water Activities</span>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__rating">
+                                <div class="tour-card__stars">
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--empty">★</span>
+                                </div>
+                                <span class="tour-card__reviews">(584 reviews)</span>
+                            </div>
+                        </div>
+                        <h3 class="tour-card__title">Westminster to Greenwich River Thames</h3>
+                        <div class="tour-card__features">
+                            <div class="tour-card__feature">
+                                <i class="fas fa-clock"></i>
+                                <span>2 hours</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-bus"></i>
+                                <span>Transport</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-users"></i>
+                                <span>Family Plan</span>
+                            </div>
+                        </div></div>
+                        </div>
+                        <div class="tour-card__price">
+                            <span class="tour-card__price-amount">$35.00</span>
+                            <span class="tour-card__price-text">per person</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tour Card 3 -->
+                <div class="tour-card">
+                    <div class="tour-card__image">
+                        <img src="../../images/city-tour-main.png" alt="Westminster to Greenwich River Thames">
+                    </div>
+                    <div class="tour-card__content">
+                        <div>
+                            <div><div class="tour-card__tags">
+                            <span class="tour-card__tag">Water Activities</span>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__rating">
+                                <div class="tour-card__stars">
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--empty">★</span>
+                                </div>
+                                <span class="tour-card__reviews">(584 reviews)</span>
+                            </div>
+                        </div>
+                        <h3 class="tour-card__title">Westminster to Greenwich River Thames</h3>
+                        <div class="tour-card__features">
+                            <div class="tour-card__feature">
+                                <i class="fas fa-clock"></i>
+                                <span>2 hours</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-bus"></i>
+                                <span>Transport</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-users"></i>
+                                <span>Family Plan</span>
+                            </div>
+                        </div></div>
+                        </div>
+                        <div class="tour-card__price">
+                            <span class="tour-card__price-amount">$35.00</span>
+                            <span class="tour-card__price-text">per person</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tour Card 4 -->
+                <div class="tour-card">
+                    <div class="tour-card__image">
+                        <img src="../../images/city-tour-main.png" alt="Westminster to Greenwich River Thames">
+                    </div>
+                    <div class="tour-card__content">
+                        <div>
+                            <div><div class="tour-card__tags">
+                            <span class="tour-card__tag">Water Activities</span>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__rating">
+                                <div class="tour-card__stars">
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--empty">★</span>
+                                </div>
+                                <span class="tour-card__reviews">(584 reviews)</span>
+                            </div>
+                        </div>
+                        <h3 class="tour-card__title">Westminster to Greenwich River Thames</h3>
+                        <div class="tour-card__features">
+                            <div class="tour-card__feature">
+                                <i class="fas fa-clock"></i>
+                                <span>2 hours</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-bus"></i>
+                                <span>Transport</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-users"></i>
+                                <span>Family Plan</span>
+                            </div>
+                        </div></div>
+                        </div>
+                        <div class="tour-card__price">
+                            <span class="tour-card__price-amount">$35.00</span>
+                            <span class="tour-card__price-text">per person</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tour Card 5 -->
+                <div class="tour-card">
+                    <div class="tour-card__image">
+                        <img src="../../images/city-tour-main.png" alt="Westminster to Greenwich River Thames">
+                    </div>
+                    <div class="tour-card__content">
+                        <div><div class="tour-card__tags">
+                            <span class="tour-card__tag">Water Activities</span>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__rating">
+                                <div class="tour-card__stars">
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--empty">★</span>
+                                </div>
+                                <span class="tour-card__reviews">(584 reviews)</span>
+                            </div>
+                        </div>
+                        <h3 class="tour-card__title">Westminster to Greenwich River Thames</h3>
+                        <div class="tour-card__features">
+                            <div class="tour-card__feature">
+                                <i class="fas fa-clock"></i>
+                                <span>2 hours</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-bus"></i>
+                                <span>Transport</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-users"></i>
+                                <span>Family Plan</span>
+                            </div>
+                        </div></div>
+                        <div class="tour-card__price">
+                            <span class="tour-card__price-amount">$35.00</span>
+                            <span class="tour-card__price-text">per person</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tour Card 6 -->
+                <div class="tour-card">
+                    <div class="tour-card__image">
+                        <img src="../../images/city-tour-main.png" alt="Westminster to Greenwich River Thames">
+                    </div>
+                    <div class="tour-card__content">
+                        <div><div class="tour-card__tags">
+                            <span class="tour-card__tag">Water Activities</span>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__rating">
+                                <div class="tour-card__stars">
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--empty">★</span>
+                                </div>
+                                <span class="tour-card__reviews">(584 reviews)</span>
+                            </div>
+                        </div>
+                        <h3 class="tour-card__title">Westminster to Greenwich River Thames</h3>
+                        <div class="tour-card__features">
+                            <div class="tour-card__feature">
+                                <i class="fas fa-clock"></i>
+                                <span>2 hours</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-bus"></i>
+                                <span>Transport</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-users"></i>
+                                <span>Family Plan</span>
+                            </div>
+                        </div></div>
+                        <div class="tour-card__price">
+                            <span class="tour-card__price-amount">$35.00</span>
+                            <span class="tour-card__price-text">per person</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tour Card 7 -->
+                <div class="tour-card">
+                    <div class="tour-card__image">
+                        <img src="../../images/city-tour-main.png" alt="Westminster to Greenwich River Thames">
+                    </div>
+                    <div class="tour-card__content">
+                        <div><div class="tour-card__tags">
+                            <span class="tour-card__tag">Water Activities</span>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__rating">
+                                <div class="tour-card__stars">
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--empty">★</span>
+                                </div>
+                                <span class="tour-card__reviews">(584 reviews)</span>
+                            </div>
+                        </div>
+                        <h3 class="tour-card__title">Westminster to Greenwich River Thames</h3>
+                        <div class="tour-card__features">
+                            <div class="tour-card__feature">
+                                <i class="fas fa-clock"></i>
+                                <span>2 hours</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-bus"></i>
+                                <span>Transport</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-users"></i>
+                                <span>Family Plan</span>
+                            </div>
+                        </div></div>
+                        <div class="tour-card__price">
+                            <span class="tour-card__price-amount">$35.00</span>
+                            <span class="tour-card__price-text">per person</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tour Card 8 -->
+                <div class="tour-card">
+                    <div class="tour-card__image">
+                        <img src="../../images/city-tour-main.png" alt="Westminster to Greenwich River Thames">
+                    </div>
+                    <div class="tour-card__content">
+                        <div><div class="tour-card__tags">
+                            <span class="tour-card__tag">Water Activities</span>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__rating">
+                                <div class="tour-card__stars">
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--empty">★</span>
+                                </div>
+                                <span class="tour-card__reviews">(584 reviews)</span>
+                            </div>
+                        </div>
+                        <h3 class="tour-card__title">Westminster to Greenwich River Thames</h3>
+                        <div class="tour-card__features">
+                            <div class="tour-card__feature">
+                                <i class="fas fa-clock"></i>
+                                <span>2 hours</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-bus"></i>
+                                <span>Transport</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-users"></i>
+                                <span>Family Plan</span>
+                            </div>
+                        </div></div>
+                        <div class="tour-card__price">
+                            <span class="tour-card__price-amount">$35.00</span>
+                            <span class="tour-card__price-text">per person</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tour Card 9 -->
+                <div class="tour-card">
+                    <div class="tour-card__image">
+                        <img src="../../images/city-tour-main.png" alt="Westminster to Greenwich River Thames">
+                    </div>
+                    <div class="tour-card__content">
+                        <div><div class="tour-card__tags">
+                            <span class="tour-card__tag">Water Activities</span>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__rating">
+                                <div class="tour-card__stars">
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--empty">★</span>
+                                </div>
+                                <span class="tour-card__reviews">(584 reviews)</span>
+                            </div>
+                        </div>
+                        <h3 class="tour-card__title">Westminster to Greenwich River Thames</h3>
+                        <div class="tour-card__features">
+                            <div class="tour-card__feature">
+                                <i class="fas fa-clock"></i>
+                                <span>2 hours</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-bus"></i>
+                                <span>Transport</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-users"></i>
+                                <span>Family Plan</span>
+                            </div>
+                        </div></div>
+                        <div class="tour-card__price">
+                            <span class="tour-card__price-amount">$35.00</span>
+                            <span class="tour-card__price-text">per person</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tour Card 10 -->
+                <div class="tour-card">
+                    <div class="tour-card__image">
+                        <img src="../../images/city-tour-main.png" alt="Westminster to Greenwich River Thames">
+                    </div>
+                    <div class="tour-card__content">
+                        <div><div class="tour-card__tags">
+                            <span class="tour-card__tag">Water Activities</span>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__rating">
+                                <div class="tour-card__stars">
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--filled">★</span>
+                                    <span class="star star--empty">★</span>
+                                </div>
+                                <span class="tour-card__reviews">(584 reviews)</span>
+                            </div>
+                        </div>
+                        <h3 class="tour-card__title">Westminster to Greenwich River Thames</h3>
+                        <div class="tour-card__features">
+                            <div class="tour-card__feature">
+                                <i class="fas fa-clock"></i>
+                                <span>2 hours</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-bus"></i>
+                                <span>Transport</span>
+                            </div>
+                            <div class="tour-card__divider"></div>
+                            <div class="tour-card__feature">
+                                <i class="fas fa-users"></i>
+                                <span>Family Plan</span>
+                            </div>
+                        </div></div>
+                        <div class="tour-card__price">
+                            <span class="tour-card__price-amount">$35.00</span>
+                            <span class="tour-card__price-text">per person</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Load More Button -->
+                <div class="load-more-container">
+                    <button class="load-more-btn">
+                        <span class="load-more-text">Load More</span>
+                    </button>
+                </div>
+            </section>
+        </div>
+        <!-- Gallery Section -->
+        <section class="gallery">
+            <div class="gallery__container">
+                <div class="gallery__header">
+                    <div class="gallery__text">
+                        <h3 class="gallery__title">From The Gallery</h3>
+                        <p class="gallery__description">
+                            Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. 
+                            Velit officia consequat duis enim velit mollit
+                        </p>
+                    </div>
+                    <button class="gallery__view-all-btn">View All ../images</button>
+                </div>
+                
+                <div class="gallery__grid">
+                    <div class="gallery__item">
+                        <img src="../images/gallery-1.png" alt="Gallery 1" class="gallery__image">
+                    </div>
+                    <div class="gallery__item">
+                        <img src="../images/gallery-1.png" alt="Gallery 2" class="gallery__image">
+                    </div>
+                    <div class="gallery__item">
+                        <img src="../images/gallery-1.png" alt="Gallery 3" class="gallery__image">
+                    </div>
+                    <div class="gallery__item">
+                        <img src="../images/gallery-1.png" alt="Gallery 4" class="gallery__image">
+                    </div>
+                    <div class="gallery__item">
+                        <img src="../images/gallery-1.png" alt="Gallery 5" class="gallery__image">
+                    </div>
+                    <div class="gallery__item">
+                        <img src="../images/gallery-1.png" alt="Gallery 6" class="gallery__image">
+                    </div>
+                    <div class="gallery__item">
+                        <img src="../images/gallery-1.png" alt="Gallery 7" class="gallery__image">
+                    </div>
+                    <div class="gallery__item">
+                        <img src="../images/gallery-1.png" alt="Gallery 8" class="gallery__image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Stories Section -->
+        <section class="latest-stories">
+            <div class="latest-stories__container">
+                <div class="latest-stories__header">
+                    <div class="latest-stories__text">
+                        <h3 class="latest-stories__title">Latest Stories</h3>
+                        <p class="latest-stories__description">
+                            Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. 
+                            Velit officia consequat duis enim velit mollit
+                        </p>
+                    </div>
+                    <button class="latest-stories__view-all-btn">View All Posts</button>
+                </div>
+                
+                <div class="latest-stories__grid">
+                    <article class="latest-stories__card">
+                        <div class="latest-stories__card-image">
+                            <img src="../images/story-1.png" alt="Story 1" class="latest-stories__img">
+                        </div>
+                        <div class="latest-stories__card-content">
+                            <div class="latest-stories__author">
+                                <img src="../images/author-1.png" alt="Author 1" class="latest-stories__author-avatar">
+                                <span class="latest-stories__author-name">Jackie Moncada</span>
+                            </div>
+                            <h4 class="latest-stories__card-title">7 Signs and Symptoms of Iodine Deficiency</h4>
+                        </div>
+                    </article>
+                    
+                    <article class="latest-stories__card">
+                        <div class="latest-stories__card-image">
+                            <img src="../images/story-1.png" alt="Story 2" class="latest-stories__img">
+                        </div>
+                        <div class="latest-stories__card-content">
+                            <div class="latest-stories__author">
+                                <img src="../images/author-1.png" alt="Author 2" class="latest-stories__author-avatar">
+                                <span class="latest-stories__author-name">Jackie Moncada</span>
+                            </div>
+                            <h4 class="latest-stories__card-title">How to Fix Your Sleep Schedule: 7 Easy Ways</h4>
+                        </div>
+                    </article>
+                    
+                    <article class="latest-stories__card">
+                        <div class="latest-stories__card-image">
+                            <img src="../images/story-1.png" alt="Story 3" class="latest-stories__img">
+                        </div>
+                        <div class="latest-stories__card-content">
+                            <div class="latest-stories__author">
+                                <img src="../images/author-1.png" alt="Author 3" class="latest-stories__author-avatar">
+                                <span class="latest-stories__author-name">Jackie Moncada</span>
+                            </div>
+                            <h4 class="latest-stories__card-title">10 Proven Health Benefits of Cinnamon</h4>
+                        </div>
+                    </article>
+                    
+                    <article class="latest-stories__card">
+                        <div class="latest-stories__card-image">
+                            <img src="../images/story-1.png" alt="Story 4" class="latest-stories__img">
+                        </div>
+                        <div class="latest-stories__card-content">
+                            <div class="latest-stories__author">
+                                <img src="../images/author-1.png" alt="Author 4" class="latest-stories__author-avatar">
+                                <span class="latest-stories__author-name">Jackie Moncada</span>
+                            </div>
+                            <h4 class="latest-stories__card-title">11 Health Benefits of Turmeric and Curcumin</h4>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__content">
+                <!-- Language & Currency Section -->
+                <div class="footer__section">
+                    <h3 class="footer__section-title">Language</h3>
+                    <div class="footer__dropdown">
+                        <div class="footer__dropdown-content">
+                            <img src="../../images/flag-uk.png" alt="UK Flag" class="footer__flag">
+                            <span class="footer__dropdown-text">English (UK)</span>
+                            <i class="fas fa-caret-down footer__dropdown-icon"></i>
+                        </div>
+                    </div>
+                    
+                    <h3 class="footer__section-title">Currency</h3>
+                    <div class="footer__dropdown">
+                        <div class="footer__dropdown-content">
+                            <span class="footer__dropdown-text">U.S. Dollar ($)</span>
+                            <i class="fas fa-caret-down footer__dropdown-icon"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Company Section -->
+                <div class="footer__section">
+                    <h3 class="footer__section-title">Company</h3>
+                    <div class="footer__links">
+                        <a href="#" class="footer__link">About Us</a>
+                        <a href="#" class="footer__link">Blog</a>
+                        <a href="#" class="footer__link">Press Room</a>
+                        <a href="#" class="footer__link">Careers</a>
+                    </div>
+                </div>
+
+                <!-- Help Section -->
+                <div class="footer__section">
+                    <h3 class="footer__section-title">Help</h3>
+                    <div class="footer__links">
+                        <a href="#" class="footer__link">Contact us</a>
+                        <a href="#" class="footer__link">FAQs</a>
+                        <a href="#" class="footer__link">Terms and conditions</a>
+                        <a href="#" class="footer__link">Privacy policy</a>
+                        <a href="#" class="footer__link">Sitemap</a>
+                    </div>
+                </div>
+
+                <!-- Payment Methods Section -->
+                <div class="footer__section">
+                    <h3 class="footer__section-title">Payment methods possible</h3>
+                    <div class="footer__payment-methods">
+                        <div class="footer__payment-row">
+                            <img src="../../images/payment-visa.png" alt="Visa" class="footer__payment-icon">
+                            <img src="../../images/payment-mastercard.png" alt="Mastercard" class="footer__payment-icon">
+                            <img src="../../images/payment-amex.png" alt="American Express" class="footer__payment-icon">
+                            <img src="../../images/payment-paypal.png" alt="PayPal" class="footer__payment-icon">
+                        </div>
+                        <div class="footer__payment-row">
+                            <img src="../../images/payment-apple-pay.png" alt="Apple Pay" class="footer__payment-icon">
+                            <img src="../../images/payment-google-pay.png" alt="Google Pay" class="footer__payment-icon">
+                            <img src="../../images/payment-stripe.png" alt="Stripe" class="footer__payment-icon">
+                        </div>
+                    </div>
+                    
+                    <h3 class="footer__section-title">Company</h3>
+                    <p class="footer__description">Become a Tour guide for Us</p>
+                </div>
+            </div>
+
+            <!-- Social Media Section -->
+            <div class="footer__social">
+                <a href="#" class="footer__social-link footer__social-link--facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="footer__social-link footer__social-link--twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="footer__social-link footer__social-link--instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="footer__social-link footer__social-link--youtube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+
+            <!-- Copyright Section -->
+            <div class="footer__copyright">
+                <p class="footer__copyright-text">Copyright 2021 Tour Guide. All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

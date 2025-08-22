@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Tour Guide</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header header--profile">
+        <div class="header__container">
+            <div class="header__logo">
+                <!-- <h1 class="header__title">tour guide</h1> -->
+                <img src="../images/logo.png" alt="logo" class="header__logo-img">
+            </div>
+            <nav class="header__nav">
+                <button class="header__nav-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="header__nav-list" id="mobileMenu">
+                    <li class="header__nav-item">
+                        <a href="../index.html" class="header__nav-link">Home</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#" class="header__nav-link">About Us</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#" class="header__nav-link">Popular Destinations</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#" class="header__nav-link">Our Packages</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#" class="header__nav-link">Help</a>
+                    </li>
+                </ul>
+                <div class="header__auth">
+                    <button class="header__signin-btn">Sign In</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="main__container">
+            <!-- Page Header -->
+            <div class="page-header">
+                <h1 class="page-header__title">My Profile</h1>
+                <nav class="page-header__breadcrumb">
+                    <span class="page-header__breadcrumb-text">Home/My Profile</span>
+                </nav>
+            </div>
+
+            <!-- Profile Card -->
+            <div class="profile-card">
+                <div class="profile-card__sidebar">
+                    <!-- Profile Avatar Section -->
+                    <div class="profile-avatar">
+                        <div class="profile-avatar__image">
+                            <img src="../images/profile-avatar.png" alt="Profile Avatar" class="profile-avatar__img">
+                            <div class="profile-avatar__edit">
+                                <i class="fas fa-pencil profile-avatar__edit-icon"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Profile Info Section -->
+                    <div class="profile-info">
+                        <h3 class="profile-info__title">Profile Informations</h3>
+                        <div class="profile-info__item">
+                            <div class="profile-info__location">
+                                <i class="fas fa-map-marker-alt profile-info__icon"></i>
+                                <span class="profile-info__text">Gothenburg</span>
+                            </div>
+                            <div class="profile-info__separator"></div>
+                            <div class="profile-info__birthday">
+                                <i class="fas fa-birthday-cake profile-info__icon"></i>
+                                <span class="profile-info__text">15th February</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Actions -->
+                    <div class="quick-actions">
+                        <div class="quick-actions__item">
+                            <h4 class="quick-actions__title">Booking History</h4>
+                        </div>
+                        <div class="quick-actions__item">
+                            <h4 class="quick-actions__title">Newsletter Subscription</h4>
+                        </div>
+                        <div class="quick-actions__item">
+                            <h4 class="quick-actions__title">Manage notifications</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-card__content">
+                    <!-- Personal Information Section -->
+                    <div class="profile-section">
+                        <h2 class="profile-section__title">Personal Information</h2>
+                        
+                        <div class="profile-form">
+                            <div class="profile-form__group">
+                                <label class="profile-form__label">Name:</label>
+                                <div class="profile-form__input-wrapper">
+                                    <input type="text" class="profile-form__input" value="Masum Rana" readonly>
+                                </div>
+                            </div>
+
+                            <div class="profile-form__group">
+                                <label class="profile-form__label">Date of Birth:</label>
+                                <div class="profile-form__input-wrapper">
+                                    <input type="text" class="profile-form__input" value="15/03/1886" readonly>
+                                    <i class="fas fa-calendar profile-form__calendar-icon"></i>
+                                </div>
+                            </div>
+
+                            <div class="profile-form__group">
+                                <label class="profile-form__label">Phone:</label>
+                                <div class="profile-form__input-wrapper">
+                                    <input type="text" class="profile-form__input" value="+46-7644 394 68" readonly>
+                                </div>
+                            </div>
+
+                            <div class="profile-form__group">
+                                <label class="profile-form__label">Location:</label>
+                                <div class="profile-form__input-wrapper">
+                                    <input type="text" class="profile-form__input" value="Gothenburg" readonly>
+                                </div>
+                            </div>
+
+                            <button class="profile-form__save-btn">Save</button>
+                        </div>
+                    </div>
+
+                    <!-- Security Section -->
+                    <div class="profile-section">
+                        <h2 class="profile-section__title">Security</h2>
+                        
+                        <div class="profile-form">
+                            <div class="profile-form__group">
+                                <label class="profile-form__label">Email Address</label>
+                                <div class="profile-form__input-wrapper">
+                                    <input type="email" class="profile-form__input" value="masumrana15@gmail.com" readonly>
+                                </div>
+                            </div>
+
+                            <div class="profile-form__group">
+                                <label class="profile-form__label">Password</label>
+                                <div class="profile-form__input-wrapper">
+                                    <input type="password" class="profile-form__input" value="**********" readonly>
+                                </div>
+                            </div>
+
+                            <div class="profile-form__group">
+                                <label class="profile-form__label">Confirm Password</label>
+                                <div class="profile-form__input-wrapper">
+                                    <input type="password" class="profile-form__input" value="**********" readonly>
+                                </div>
+                            </div>
+
+                            <button class="profile-form__save-btn">Save</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__content">
+                <!-- Language & Currency Section -->
+                <div class="footer__section">
+                    <h3 class="footer__section-title">Language</h3>
+                    <div class="footer__dropdown">
+                        <div class="footer__dropdown-content">
+                            <img src="../images/flag-uk.png" alt="UK Flag" class="footer__flag">
+                            <span class="footer__dropdown-text">English (UK)</span>
+                            <i class="fas fa-caret-down footer__dropdown-icon"></i>
+                        </div>
+                    </div>
+                    
+                    <h3 class="footer__section-title">Currency</h3>
+                    <div class="footer__dropdown">
+                        <div class="footer__dropdown-content">
+                            <span class="footer__dropdown-text">U.S. Dollar ($)</span>
+                            <i class="fas fa-caret-down footer__dropdown-icon"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Company Section -->
+                <div class="footer__section">
+                    <h3 class="footer__section-title">Company</h3>
+                    <div class="footer__links">
+                        <a href="#" class="footer__link">About Us</a>
+                        <a href="#" class="footer__link">Blog</a>
+                        <a href="#" class="footer__link">Press Room</a>
+                        <a href="#" class="footer__link">Careers</a>
+                    </div>
+                </div>
+
+                <!-- Help Section -->
+                <div class="footer__section">
+                    <h3 class="footer__section-title">Help</h3>
+                    <div class="footer__links">
+                        <a href="#" class="footer__link">Contact us</a>
+                        <a href="#" class="footer__link">FAQs</a>
+                        <a href="#" class="footer__link">Terms and conditions</a>
+                        <a href="#" class="footer__link">Privacy policy</a>
+                        <a href="#" class="footer__link">Sitemap</a>
+                    </div>
+                </div>
+
+                <!-- Payment Methods Section -->
+                <div class="footer__section">
+                    <h3 class="footer__section-title">Payment methods possible</h3>
+                    <div class="footer__payment-methods">
+                        <div class="footer__payment-row">
+                            <img src="../images/payment-visa.png" alt="Visa" class="footer__payment-icon">
+                            <img src="../images/payment-mastercard.png" alt="Mastercard" class="footer__payment-icon">
+                            <img src="../images/payment-amex.png" alt="American Express" class="footer__payment-icon">
+                            <img src="../images/payment-paypal.png" alt="PayPal" class="footer__payment-icon">
+                        </div>
+                        <div class="footer__payment-row">
+                            <img src="../images/payment-apple-pay.png" alt="Apple Pay" class="footer__payment-icon">
+                            <img src="../images/payment-google-pay.png" alt="Google Pay" class="footer__payment-icon">
+                            <img src="../images/payment-stripe.png" alt="Stripe" class="footer__payment-icon">
+                        </div>
+                    </div>
+                    
+                    <h3 class="footer__section-title">Company</h3>
+                    <p class="footer__description">Become a Tour guide for Us</p>
+                </div>
+            </div>
+
+            <!-- Social Media Section -->
+            <div class="footer__social">
+                <a href="#" class="footer__social-link footer__social-link--facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="footer__social-link footer__social-link--twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="footer__social-link footer__social-link--instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="footer__social-link footer__social-link--youtube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+
+            <!-- Copyright Section -->
+            <div class="footer__copyright">
+                <p class="footer__copyright-text">Copyright 2021 Tour Guide. All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
